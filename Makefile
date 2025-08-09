@@ -2,7 +2,7 @@ TOPDIR := $(shell git rev-parse --show-toplevel)
 TOOLCHAIN_DIR := $(TOPDIR)/toolchain
 
 ## APP_NAME is mandatory
-APP_NAME := agent-svc
+APP_NAME := agent-test21
 VERSION_PREFIX := v0.0.2
 VERSION := $(VERSION_PREFIX)-$(shell git -C $(TOPDIR) rev-parse --short HEAD)$(shell git -C $(TOPDIR) diff --quiet || echo '-dirty')
 
